@@ -7,14 +7,14 @@ This page describes how to use the Rhyme Analysis website
 ### Before Submitting a Song Query
 
 To submit a query, simply add a song name and artist name and click the submit button. If the song is present within the database, the output will be shown shortly.
-![Homepage](https://i.imgur.com/zQWnfLT.png)
+![Homepage](https://i.imgur.com/RUH5cBZ.png)
 
 ***
 
 ### After Submitting the Song Query
 
 This is what the expected output should look like. The output looks at the rhyme scheme for each song per section. The colors reset per section which means each word within a section that rhymes will have the same color.
-![Output](https://i.imgur.com/I3nOzcJ.png)
+![Output](https://i.imgur.com/v1UZ69Y.png)
 
 ***
 
