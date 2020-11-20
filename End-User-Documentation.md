@@ -21,7 +21,8 @@ This is what the expected output should look like. The output looks at the rhyme
 ### Spotify Authentication
 
 When you hit the tab for the Spotify page, you will be directed to a page that has a button to sign into your Spotify. Once you hit the button, you will be redirected to a Spotify authentication page in which you sign in with your Spotify account information. After doing so, you will be directed to our Spotify page in which you will be able to access your Spotify music through our webpage.
-![Authentication](<insert url for snippet>) 
+![BeforeAuthentication](https://i.imgur.com/wBrXjMW.png) 
+![Authentication](https://i.imgur.com/piudz64.png) 
 
 ***
 
