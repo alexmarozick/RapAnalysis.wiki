@@ -5,6 +5,12 @@
 | Week 3: <br>10/12 - 10/18 | -- Finish Rhyme Scheme Algorithm<br> -- Improve UI/UX<br> -- Get highlighting done<br> --Get Spotify Playlist and Recent Play logic into Spotify page<br>  | --Improved UI/UX significantly <br> -- Finished Rhyme Scheme Algorithm<br><br>--Completed a presentable Minimum Viable Product  |
 | Week 4:<br>10/19 - 10/23  | --Clean Up and organize GitHub Repo for presentation<br>--Host our service on an external server for public release<br>--Create an installation / build process for other developers<br>--Write documentation for installing and using our product | --Finishing touches on UI/UX <br>--Finalized a repeatable installation process using Make and Python Venv<br>--Hosted our App on Heroku <br>--Wrote documentation for developers and end users<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
+### Delegation of Responsibilities: 
+
+Juno -- Backend Rhyme Detection algorithm and Database construction
+Abduarraheem -- Spotify and Genius API Integration 
+Alex -- Front End Webdesign / CSS / Styling
+
 ### Work Culture: 
 While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
 
