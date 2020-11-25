@@ -33,6 +33,9 @@ A Spotify Client ID and Secret ID are required to deploy the RapAnalyzer Website
 [Obtain the IDs Here](https://developer.spotify.com/dashboard/applications)
 1. Log in with Spotify and Create a new App
 2. Copy the Client ID and Client Secret to the `SPOTIPY_CLIENT_ID` and `SPOTIPY_CLIENT_SECRET` fields in the `config.ini`
+3. Under "Edit Settings", add a Redirect URI with the following form: `<yourURLHere>\spotify_login`. This should be the same as the redirect URL in your `config.ini`
+
+[https://developer.spotify.com/documentation/general/guides/app-settings/](More information is located here)
 
 ## MongoDB Client
 *Not Required For Local Rhyme Detection Analysis*
