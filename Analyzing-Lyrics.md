@@ -37,7 +37,7 @@ While we cannot provide developers with our custom lyrics database hosted on Mon
 
 
 ## Analyzing A Single Song 
-executing `analyzeSong.py` from the command line performs rhyme detection on a supplied text file with lyrics copied from Genius.com and can be used in the following manner: 
+Executing `analyzeSong.py` from the command line performs rhyme detection on a supplied text file with lyrics copied from Genius.com and can be used in the following manner: 
     
     python3 analyzeSong.py [-t][-j] FILENAME
     -t : FILENAME == is a text file of lyrics copied from Genius.com
