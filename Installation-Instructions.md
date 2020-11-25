@@ -9,7 +9,7 @@ The provided Makefile builds our app on linux machines.
 To Install, download or clone our repo with `git clone https://github.com/alexmarozick/RapAnalysis.git`
 
 1. Navigate to the root of the repo
-2. run `make` to build our project in a virtual environment. This does the followng: 
+2. run `make` to build our project in a virtual environment. This does the following: 
 
     a. Builds a venv with requirements listed in `requirements.txt` and current version of LyricsGenius library
 
