@@ -7,14 +7,14 @@ This page describes how to use the Rhyme Analysis website
 ### Before Submitting a Song Query
 
 To submit a query, simply add a song name and artist name and click the submit button. If the song is present within the database, the output will be shown shortly.
-![Homepage](https://i.imgur.com/RUH5cBZ.png)
+![Homepage](https://i.imgur.com/YV8oNRA.png)
 
 ***
 
 ### After Submitting the Song Query
 
 This is what the expected output should look like. The output looks at the rhyme scheme for each song per section. The colors reset per section which means each word within a section that rhymes will have the same color.
-![Output](https://i.imgur.com/v1UZ69Y.png)
+![Output](https://i.imgur.com/NGu7UjB.png)
 
 ***
 
@@ -29,7 +29,7 @@ When you hit the tab for the Spotify page, you will be directed to a page that h
 ### Spotify Page
 
 This page is only accessible when signed into your Spotify account. It allows you to access your Playlists and your recent plays which will be shown within an embedding. The dropdown bars allow you to pick a specific playlist or song from your recents to analyze. After choosing what to analyze, you will be able to use the dropdown near the output box to tab through the outputted lyrics.
-![SpotifyPage](<insert url for snippet>) 
+![SpotifyPage](https://i.imgur.com/v7jvtfu.png) 
 
 
 
