@@ -42,25 +42,27 @@ executing `analyzeSong.py` from the command line performs rhyme detection on a s
     python3 analyzeSong.py [-t][-j] FILENAME
     -t : FILENAME == is a text file of lyrics copied from Genius.com
     OR
-    -j : FILENAME is a json file generated from BuildDB.py
+    -j : FILENAME is a json file generated from BuildDB.py or analyzeSong.py
     used to re-analyze a previously built database if the rhyme detection algorithm is updated 
 
 `analyzeSong.py` outputs a JSON file of the same format as `buildDB.py`
 
-## Re-Analyzing a previously built database 
-`analyzeSong.py` can be used with the `-j` flag to re-analyze a database built with `buildDB.py` this takes significantly less time than building the database as it does not involve searching for lyrics through LyricsGenius
+## Re-Analyzing a previously built database or song JSON
+`analyzeSong.py` can be used with the `-j` flag to re-analyze a JSON file created by `buildDB.py` or a previous call to `analyzeSong.py` this takes significantly less time than building the database as it does not involve searching for lyrics through LyricsGenius. You may want to do this when testing changes to the Rhyme detection algorithm  Ex:
+
+`python3 analyzeSong.py -j LyricsDatabase.json` 
 
 
 ## Interpreting Results 
+A section's rhyme information is stored as a list of rhyme numbers: word A and word B rhyme if `RhymeList[IndexOf(A)] == RhymeList[IndexOf(B)]`, We use rhyme numbers to determine which color to ascribe to a set of words on the Rap Analyzer Web service. Rhyme numbers can also be used for statistical analysis, ex: taking the average number of unique rhymes per artist or comparing the number of rhymes album by album across an artist's discography. 
+
+The `marked` field of the generated JSON files gives a visual representation of the rhyme numbers where the words of a song are encapsulated between their rhyme number: 
+
+            0Dodgin'0 bullets, 0reapin'0 what you 1sow1
+            And 0stackin'0 up the footage, 0livin'0 on the 1go1
+
+            [0, -1, 0, -1, -1, 1, -1, 0, -1, -1, 0, -1, -1, 1]
 
 
 
-
-Run `make activate` to activate the Rap Analysis python venv before running `analyzeSong.py` or `buildDB.py`
-
-While we cannot provide developers with our custom lyrics database hosted on MongoDB, developers can obtain data to test and improve upon our Rhyme Analysis algorithm using a database of their own in three ways:
-1. Copying song lyrics from Genius.com
-   1. With this method, you can analyze a song one at a time by copying lyrics directly from Genius.com into a text file then running `python3 analyzeSong.py YOURTEXTFILE.txt`
-
-The following two methods are intended for developers looking to do data analysis on a large batch of analyzed songs. 
 
