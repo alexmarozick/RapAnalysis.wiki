@@ -53,4 +53,7 @@ If you wish to build our Rap Analyzer website locally instead of visiting it [he
 9. In your Cluster create a database, enter the database's name in the `DB_NAME` field in `config.ini`
 
 
+Once your Config.ini file is filled, type `make run` to run the server
+
+
 Please proceed to the [Analyzing Lyrics](https://github.com/alexmarozick/RapAnalysis/wiki/Analyzing-Lyrics) Wikipage 
