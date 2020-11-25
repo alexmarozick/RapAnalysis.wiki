@@ -39,8 +39,8 @@ A Spotify Client ID and Secret ID are required to deploy the RapAnalyzer Website
 
 
 ## MongoDB Client
-*Not Required For Local Rhyme Detection Analysis*
-<!-- TODO: PUT THE LINK TO HOSTED HIROKU HERE -->
+*Not Required For Local Rhyme Detection Analysis, however, you cannot run the Rap Analyzer Website without supplying MongoDB credentials as specified in the config.ini*
+
 If you wish to build our Rap Analyzer website locally instead of visiting it [here](https://rhyme-analyzer.herokuapp.com), you must construct a hosted Database using `buildDB.py` and MongoDB Atlas for our website to query. More on this in the Obtaining Lyrics section.  
 
 1. Log in or create a MongDB Atlas account
