@@ -8,7 +8,7 @@
 ### Delegation of Responsibilities: 
 
 Juno -- Backend Rhyme Detection algorithm and Database construction <br>
-Abduarraheem -- Spotify and Genius API Integration 
+Abduarraheem -- Spotify and Genius API Integration <br>
 Alex -- Front End Webdesign / CSS / Styling / Flask 
 
 ### Work Culture: 
