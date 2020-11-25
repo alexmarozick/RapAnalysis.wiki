@@ -37,7 +37,7 @@ A Spotify Client ID and Secret ID are required to deploy the RapAnalyzer Website
 ## MongoDB Client
 *Not Required For Local Rhyme Detection Analysis*
 <!-- TODO: PUT THE LINK TO HOSTED HIROKU HERE -->
-If you wish to build our Rap Analyzer website locally instead of visiting it [here](https://rhyme-analyzer.herokuapp.com), you must construct a hosted Database using `buildDB.py` and MongoDB Atlas. More on this in the Obtaining Lyrics section.  
+If you wish to build our Rap Analyzer website locally instead of visiting it [here](https://rhyme-analyzer.herokuapp.com), you must construct a hosted Database using `buildDB.py` and MongoDB Atlas for our website to query. More on this in the Obtaining Lyrics section.  
 
 1. Log in or create a MongDB Atlas account
 2. Create a new project and a new cluster
@@ -49,27 +49,4 @@ If you wish to build our Rap Analyzer website locally instead of visiting it [he
 9. In your Cluster create a database, enter the database's name in the `DB_NAME` field in `config.ini`
 
 
-# Obtaining and Analyzing Lyrics
-Run `make activate` to activate the Rap Analysis python venv before running `analyzeSong.py` or `buildDB.py`
-
-While we cannot provide developers with our custom lyrics database hosted on MongoDB, developers can obtain data to test and improve upon our Rhyme Analysis algorithm using a database of their own in three ways:
-1. Copying song lyrics from Genius.com
-   1. With this method, you can analyze a song one at a time by copying lyrics directly from Genius.com into a text file then running `python3 analyzeSong.py YOURTEXTFILE.txt`
-
-The following two methods are intended for developers looking to do data analysis on a large batch of analyzed songs. 
-
-2. Batch analysis generating a local JSON Database
-   1. Create a list of artists you would like to analyze rhymes for or use our provided `testrappers.txt` to test a small lists of artists. Custom list Must only include names of artists separated by newlines:
-
-            A1
-            A2
-            ...
-            An 
-
-   2. run `python3 buildDB.py --local YOURTEXTFILE.txt`
-   3. buildDB will use LyricsGenius to download lyrics for all songs of the artists listed in your text file, analyzing every song that contains valid lyrics, and saving your newly generated database as a json file
-
-3. Batch Analysis generating a MongoDB Database
-   1. If you opted to create a MongoDB database, running `python3 buildDB.py --remote YOURTEXTFILE.txt` 
-   2. This will download and analyze the same songs then upload all data to your MonoDB database listed in the `config.ini`
-
+Please proceed to the [Analyzing Lyrics](https://github.com/alexmarozick/RapAnalysis/wiki/Analyzing-Lyrics) Wikipage 
