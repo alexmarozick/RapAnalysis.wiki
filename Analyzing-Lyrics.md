@@ -47,7 +47,7 @@ Executing `analyzeSong.py` from the command line performs rhyme detection on a s
 
 `analyzeSong.py -j` outputs a JSON file of the same format as `buildDB.py`
 
-## Re-Analyzing a previously built database or song JSON
+## Re-Analyzing a previously built database
 `analyzeSong.py` can be used with the `-j` flag to re-analyze a JSON file created by `buildDB.py` this takes significantly less time than building the database as it does not involve searching for lyrics through LyricsGenius. You may want to do this when testing changes to the Rhyme detection algorithm  Ex:
 
 `python3 analyzeSong.py -j LyricsDatabase.json` 
