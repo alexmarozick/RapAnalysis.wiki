@@ -9,7 +9,7 @@
 
 Juno -- Backend Rhyme Detection algorithm and Database construction
 Abduarraheem -- Spotify and Genius API Integration 
-Alex -- Front End Webdesign / CSS / Styling
+Alex -- Front End Webdesign / CSS / Styling / Flask 
 
 ### Work Culture: 
 While responsibilities were delegated at the beginning of the development process, work was frequently done in collaboration over Discord Voice call or the share screen feature. This helped established common ground and formalize algorithm and architecture design. These collaborative sessions substituted for in-person whiteboarding and were instrumental in completing our tasks. 
