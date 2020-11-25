@@ -13,7 +13,7 @@ To Install, download or clone our repo with `git clone https://github.com/alexma
 
     a. Builds a venv with requirements listed in `requirements.txt` and current version of LyricsGenius library
 
-    b. downloads the CMU Pronouncing Dictionary used for analyzing words by their phonemes
+    b. Downloads the CMU Pronouncing Dictionary used for analyzing words by their phonemes
 
 
 # Configuring APIs
